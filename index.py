@@ -14,3 +14,16 @@ print(age)
 # 0r this way
 age = int(age)
 print(age)
+
+#float
+age = float(age)
+print(age)  
+
+#getting input from user
+name = input("Enter your name: ")
+print(name)
+
+# Assignment operator
+x=4
+x+=5 # x=x+5
+print(x)
