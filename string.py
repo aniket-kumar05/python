@@ -18,13 +18,20 @@ print(len(string))
 string3= "My name is Peter"
 print(string3.upper())
 print(string3.lower())
-print(string3.strip())
+print(string3.capitalize()) #capitalize first letter
+print(string3.title()) #capitalize first letter of each word
+print(string3.strip()) #remove white space
+#lstrip() rstrip() remove white space from left and right
 print(string3.replace("is", "are"))
 print(string3.split(" "))
 print(string3.split("e"))
 print(string3.split("e", 1))
-print(string3.find("e"))
-print(string3.count("e"))
+print(string3.find("e")) # return first occurrence index
+print(string3.index("e")) # return first occurrence index
+
+print(string3.find("parker")) # return -1 if not found
+
+print(string3.count("e")) # return number of occurrence
 print("Peter" in string3)
 print(string3[3:7]) # index 3 to 6
 print(string3[3:]) # index 3 to end, 3 is included
@@ -46,3 +53,8 @@ print("My name is Peter\tI am 23 years old")
 
 
 print(r"c\name")
+
+# startswith() endswith()
+string = "My name is Peter"
+print(string.startswith("My"))
+print(string.endswith("Peter"))
