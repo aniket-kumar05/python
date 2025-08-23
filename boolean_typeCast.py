@@ -1,11 +1,13 @@
 x = True
 y = False
-
+a = not x
+print(a) #  false
 print(x and y)
 print(x or y)
 print(not x)
 print(type(x))
 print(type(y))
+
 
 print(x is y)
 print(x is not y)
